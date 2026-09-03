@@ -1,7 +1,5 @@
 # Environment variables & secrets
-.env
 *.env
-.env.*
 !.env.example
 
 # Python cache & bytecode
@@ -30,8 +28,9 @@ dist/
 
 # IDE & OS
 .idea/
-.vscode/
 *.swp
 *.swo
 .DS_Store
 Thumbs.db
+config.bat
+node_modules
